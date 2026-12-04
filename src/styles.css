@@ -1,0 +1,746 @@
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif}.app{min-height:100vh;background:radial-gradient(circle at 5% 0,#f2eadc,#f8f5ef 35%,#f1ece2);color:#1d2c26}.dark{background:radial-gradient(circle at 5% 0,#263a34,#101a17 42%,#0c1210);color:#f8fafc}.nav{height:78px;display:flex;justify-content:space-between;align-items:center;padding:0 max(14px,calc((100% - 1240px)/2));background:#ffffffb8;backdrop-filter:blur(20px);border-bottom:1px solid #e5eaf1;position:sticky;top:0;z-index:5}.dark .nav{background:#080e18c7;border-color:#1e2c40}.brand{display:flex;align-items:center;gap:10px}.brandIcon{width:40px;height:40px;border-radius:13px;background:#b39158;color:#fff;display:grid;place-items:center;box-shadow:0 8px 25px #b3915840}.brand b,.brand span{display:block}.brand b{font-size:15px}.brand span{font-size:11px;color:#64748b}.navRight{display:flex;gap:8px}.round,.primary{border:0;cursor:pointer}.round{width:42px;height:42px;border-radius:13px;background:#fff;color:inherit;display:grid;place-items:center;border:1px solid #e1e7ef}.dark .round{background:#152236;border-color:#293950}.primary{height:42px;padding:0 17px;border-radius:13px;background:#b39158;color:#fff;font-weight:750;display:flex;gap:7px;align-items:center;box-shadow:0 8px 25px #b3915835}main{max-width:1240px;margin:auto;padding:42px 18px 60px}.welcome{display:flex;justify-content:space-between;align-items:flex-end;gap:25px;margin-bottom:25px}.kicker,.sectionHead span,.agendaHead span,.editorTop span{font-size:10px;letter-spacing:.16em;font-weight:800;color:#718096}.welcome h1{font-size:48px;line-height:1.02;letter-spacing:-.055em;margin:8px 0 12px}.welcome h1 em{color:#b39158;font-style:normal}.welcome p{color:#718096;max-width:570px;font-size:14px;line-height:1.6}.nextCard{width:280px;background:#1d2c26;color:#fff;border-radius:23px;padding:19px;box-shadow:0 22px 55px #1d2c2625}.nextCard span{font-size:9px;color:#94a3b8;font-weight:800;letter-spacing:.13em}.nextCard strong{display:block;font-size:19px;margin:9px 0 2px}.nextCard b{font-size:15px}.nextCard small{display:block;color:#94a3b8;margin-top:7px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-bottom:17px}.card{background:#fffdf8d9;border:1px solid #e8dfd0;border-radius:23px;box-shadow:0 16px 50px #0f172a0a;backdrop-filter:blur(18px)}.dark .card{background:#101b2bdc;border-color:#24344a;box-shadow:0 18px 55px #0003}.stat{padding:17px;display:flex;gap:13px;align-items:center}.statIcon{width:43px;height:43px;border-radius:14px;background:#f3eadb;color:#b39158;display:grid;place-items:center}.stat span,.stat small{display:block;color:#718096;font-size:11px}.stat strong{display:block;font-size:20px;margin:2px 0}.workspace{display:grid;grid-template-columns:.95fr 1.25fr;gap:17px}.calendar,.agenda{padding:23px}.sectionHead,.agendaHead{display:flex;justify-content:space-between;align-items:center}.sectionHead h2,.agendaHead h2{font-size:21px;margin:5px 0 1px;text-transform:capitalize}.agendaHead small{color:#718096;text-transform:capitalize}.arrows{display:flex;gap:5px}.arrows button,.miniAdd{border:0;background:#f1ece2;color:inherit;width:37px;height:37px;border-radius:11px;display:grid;place-items:center;cursor:pointer}.dark .arrows button,.dark .miniAdd{background:#18273b}.week,.days{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.week{margin:27px 0 8px}.week span{text-align:center;color:#94a3b8;font-size:10px;font-weight:800}.days button{height:55px;border:0;background:transparent;color:inherit;border-radius:14px;position:relative;cursor:pointer}.days button:hover{background:#f4eee4}.days button.selected{background:#b39158;color:#fff;box-shadow:0 8px 18px #b3915835}.days i{position:absolute;width:5px;height:5px;border-radius:50%;bottom:7px;left:50%;transform:translateX(-50%)}.days .selected i{background:#fff!important}.agendaBody{margin-top:20px}.empty{min-height:295px;border:1px dashed #d4dce7;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;color:#94a3b8;text-align:center}.empty div{width:52px;height:52px;border-radius:17px;background:#eef3fa;display:grid;place-items:center}.empty span{font-size:11px}.empty button{margin-top:10px;border:0;border-radius:11px;background:#b39158;color:#fff;padding:9px 13px;display:flex;gap:6px;align-items:center;font-weight:700}.shift{display:flex;border:1px solid #e4e9f0;border-radius:17px;background:#fff;overflow:hidden;margin-bottom:9px}.dark .shift{background:#121f31;border-color:#27384f}.stripe{width:5px}.shiftMain{padding:14px 15px;flex:1}.shiftLine{display:flex;justify-content:space-between}.badge{font-size:10px;font-weight:800;padding:5px 8px;border-radius:7px}.shiftLine small{color:#718096;font-size:10px}.shift h3{font-size:20px;margin:7px 0}.shift h3 i{font-style:normal;color:#94a3b8}.shift p{display:flex;gap:5px;align-items:center;color:#718096;font-size:11px;margin:4px 0}.shiftButtons{display:flex;flex-direction:column;border-left:1px solid #e7ebf1}.shiftButtons button{width:43px;flex:1;border:0;background:transparent;color:#718096;cursor:pointer}.shiftButtons .trash:hover{color:#ef4444}.modalBg{position:fixed;inset:0;background:#0b1220aa;backdrop-filter:blur(9px);display:flex;align-items:center;justify-content:center;padding:18px;z-index:20}.editor{width:min(580px,100%);background:#fff;color:#1d2c26;border-radius:27px;padding:25px;box-shadow:0 35px 100px #00000045}.dark .editor{background:#111c2c;color:#f8fafc}.editorTop{display:flex;justify-content:space-between;margin-bottom:20px}.editorTop h2{margin:5px 0;font-size:25px}.close{width:38px;height:38px;border:0;border-radius:12px;background:#f1ece2;display:grid;place-items:center;cursor:pointer}.formGrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.formGrid label{font-size:11px;font-weight:800;color:#64748b}.formGrid .full{grid-column:1/-1}.formGrid input,.formGrid select,.formGrid textarea{width:100%;margin-top:7px;padding:12px;border:1px solid #dbe3ec;border-radius:12px;background:#f8fafc;color:#1d2c26;outline:0}.dark .formGrid input,.dark .formGrid select,.dark .formGrid textarea{background:#0d1726;color:#fff;border-color:#2a3b53}.formGrid textarea{min-height:90px;resize:vertical}.editorBottom{display:flex;justify-content:space-between;margin-top:21px}.editorBottom>div{display:flex;gap:8px}.cancel,.save,.delete{border:0;border-radius:12px;padding:10px 14px;display:flex;gap:7px;align-items:center;font-weight:800;cursor:pointer}.cancel{background:#f1ece2;color:#475569}.save{background:#b39158;color:#fff}.delete{background:#fee2e2;color:#dc2626}
+/* Tabló – 10 napos, egyenletes idővonal */
+.tabloPage .roster{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
+.tabloPage .rosterTop,.tabloPage .rosterRow{grid-template-columns:190px minmax(900px,1fr);min-width:1090px}
+.tabloPage .rosterDays,.tabloPage .rosterTimeline{grid-template-columns:repeat(10,minmax(0,1fr))}
+.tabloPage .rosterDays>div{min-width:0}
+.tabloPage .rosterCell{min-width:0}
+.tabloPage .rosterShift{height:38px;min-width:58px;padding:0 9px;font-size:10px;line-height:1}
+.tabloPage .rosterShift span{display:flex;align-items:center;gap:4px;overflow:visible;white-space:nowrap;text-overflow:clip}
+.tabloPage .rosterShift .nightIcon{width:12px;height:12px;flex:none}
+
+@media(max-width:850px){.welcome{flex-direction:column;align-items:flex-start}.nextCard{width:100%}.stats{grid-template-columns:1fr}.workspace{grid-template-columns:1fr}.welcome h1{font-size:40px}}@media(max-width:560px){main{padding:28px 12px}.primary{width:42px;padding:0;justify-content:center}.primary span{display:none}.welcome h1{font-size:35px}.calendar,.agenda{padding:17px}.days button{height:48px}.formGrid{grid-template-columns:1fr}.formGrid .full{grid-column:auto}.editor{padding:20px}}
+
+/* Mobile app mode */
+@media (max-width: 700px){
+  body{background:#f4f6fa}
+  .app{min-height:100dvh;padding-bottom:78px}
+  .nav{
+    height:64px;padding:0 14px;
+    position:sticky;top:0;
+    border-bottom:1px solid rgba(148,163,184,.18);
+  }
+  .brandIcon{width:35px;height:35px;border-radius:11px}
+  .brand b{font-size:14px}
+  .brand span{font-size:10px}
+  .round{width:38px;height:38px;border-radius:12px}
+  .primary{width:38px;height:38px;padding:0;justify-content:center;border-radius:12px}
+  .primary span{display:none}
+
+  main{padding:22px 12px 20px}
+  .welcome{display:block;margin-bottom:18px}
+  .welcome h1{font-size:34px;line-height:1.02;margin:7px 0 9px}
+  .welcome p{font-size:12px;line-height:1.5;margin-bottom:15px}
+  .nextCard{width:100%;border-radius:19px;padding:15px 17px}
+  .nextCard strong{font-size:17px;margin-top:6px}
+
+  .stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:7px;
+    margin-bottom:12px;
+  }
+  .stat{
+    min-width:0;
+    padding:12px 9px;
+    border-radius:16px;
+    display:block;
+  }
+  .statIcon{width:32px;height:32px;border-radius:10px;margin-bottom:8px}
+  .statIcon svg{width:15px}
+  .stat span{font-size:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .stat strong{font-size:15px;white-space:nowrap}
+  .stat small{font-size:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+  .workspace{display:block}
+  .calendar,.agenda{padding:15px;border-radius:19px}
+  .calendar{margin-bottom:12px}
+  .sectionHead h2,.agendaHead h2{font-size:18px}
+  .week{margin:20px 0 6px}
+  .week span{font-size:9px}
+  .days{gap:2px}
+  .days button{height:43px;border-radius:11px}
+  .days button b{font-size:12px}
+  .days i{bottom:5px;width:4px;height:4px}
+
+  .agendaBody{margin-top:14px}
+  .empty{min-height:190px;border-radius:15px}
+  .empty div{width:45px;height:45px}
+  .empty span{font-size:10px}
+  .empty button{font-size:11px}
+
+  .shift{border-radius:15px}
+  .shiftMain{padding:12px}
+  .shift h3{font-size:18px;margin:6px 0}
+  .shiftButtons button{width:40px}
+  .badge{font-size:9px}
+
+  /* Bottom navigation / quick action area */
+  .mobileBar{
+    position:fixed;left:10px;right:10px;bottom:10px;height:58px;
+    border-radius:20px;background:rgba(255,255,255,.92);
+    border:1px solid rgba(148,163,184,.2);
+    box-shadow:0 12px 40px rgba(15,23,42,.18);
+    backdrop-filter:blur(20px);
+    z-index:8;
+    display:flex;align-items:center;justify-content:space-around;
+  }
+  .dark .mobileBar{background:rgba(15,25,40,.94);border-color:#26364c}
+  .mobileBar button{border:0;background:transparent;color:#64748b;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:9px}
+  .mobileBar button.active{color:#b39158;font-weight:800}
+  .mobileBar .fab{width:43px;height:43px;border-radius:15px;background:#b39158;color:#fff;display:grid;place-items:center;box-shadow:0 8px 20px #b3915845}
+}
+
+@media (max-width:390px){
+  .welcome h1{font-size:30px}
+  .stats{gap:5px}
+  .stat{padding:10px 7px}
+  .stat strong{font-size:13px}
+  .calendar,.agenda{padding:13px}
+}
+
+.auth{min-height:100dvh;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at 20% 0,#dce9ff,#f8f5ef 45%,#f1ece2)}.authCard{width:min(430px,100%);background:#fffffff0;border:1px solid #e8dfd0;border-radius:28px;padding:34px;box-shadow:0 30px 90px #0f172a18;text-align:center}.authLogo{width:56px;height:56px;margin:0 auto 18px;border-radius:18px;background:#b39158;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px #b3915840}.authCard h1{font-size:36px;line-height:.98;letter-spacing:-.05em;margin:0 0 10px}.authCard h1 em{font-style:normal;color:#b39158}.authCard>p{font-size:13px;color:#718096;margin-bottom:24px}.authCard form{text-align:left}.authCard label{display:block;font-size:11px;font-weight:800;color:#64748b;margin:12px 0}.authCard input{width:100%;margin-top:7px;padding:13px;border:1px solid #dbe3ec;border-radius:13px;background:#f8fafc;outline:0}.authBtn{width:100%;height:46px;justify-content:center;margin-top:7px}.linkBtn{border:0;background:none;color:#b39158;font-weight:700;margin-top:16px;cursor:pointer}.privacy{display:flex;justify-content:center;align-items:center;gap:5px;color:#94a3b8;margin-top:20px}.error{background:#fee2e2;color:#b91c1c;border-radius:11px;padding:10px;font-size:11px}.topError{margin-bottom:13px;display:flex;justify-content:space-between}.topError button{border:0;background:none;color:inherit;font-size:18px}.loading{min-height:100vh;display:grid;place-items:center;font-family:system-ui;color:#64748b}.sync{color:#64748b;display:grid;place-items:center}.sync svg{width:17px}.spin{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.logout{color:#ef4444!important}@media(max-width:700px){.auth{padding:15px}.authCard{padding:27px 21px;border-radius:24px}.authCard h1{font-size:32px}.sync{display:none}}
+
+/* =========================================================
+   FINAL MOBILE UI - native-like phone layout
+   ========================================================= */
+@media (max-width: 700px) {
+  html, body, #root { width: 100%; min-width: 0; overflow-x: hidden; }
+  body { -webkit-text-size-adjust: 100%; }
+  button, input, select, textarea { font-family: inherit; }
+
+  .app { min-height: 100dvh; padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
+  .nav {
+    height: 62px;
+    padding: 0 14px;
+    padding-top: env(safe-area-inset-top);
+    height: calc(62px + env(safe-area-inset-top));
+    background: rgba(255,255,255,.94);
+    box-shadow: 0 1px 0 rgba(15,23,42,.05);
+  }
+  .dark .nav { background: rgba(8,14,24,.96); }
+  .brand { gap: 9px; }
+  .brandIcon { width: 36px; height: 36px; border-radius: 11px; }
+  .brandIcon svg { width: 19px; }
+  .brand b { font-size: 14px; line-height: 1.1; }
+  .brand span { font-size: 9px; }
+  .navRight { gap: 6px; }
+  .navRight .sync { display: none; }
+  .round { width: 36px; height: 36px; border-radius: 11px; }
+  .round svg { width: 17px; }
+  .navRight .logout { display: grid; }
+  .primary { width: 36px; height: 36px; padding: 0; border-radius: 11px; justify-content: center; }
+  .primary svg { width: 18px; }
+  .primary span { display: none; }
+
+  main { width: 100%; max-width: none; padding: 18px 12px 18px; }
+  .welcome { margin: 0 0 14px; display: flex; flex-direction: column; gap: 12px; align-items: stretch; }
+  .kicker { font-size: 8px; letter-spacing: .14em; }
+  .welcome h1 { font-size: 31px; line-height: 1.02; letter-spacing: -.045em; margin: 5px 0 7px; }
+  .welcome p { font-size: 11px; line-height: 1.45; margin: 0; color: #718096; }
+  .nextCard { width: 100%; border-radius: 18px; padding: 14px 15px; box-shadow: 0 10px 30px rgba(15,23,42,.16); }
+  .nextCard span { font-size: 8px; }
+  .nextCard strong { font-size: 17px; margin: 6px 0 1px; }
+  .nextCard b { font-size: 14px; }
+  .nextCard small { font-size: 10px; margin-top: 5px; }
+
+  .topError { font-size: 10px; margin-bottom: 12px; }
+
+  /* horizontally scrollable KPI cards instead of three cramped columns */
+  .stats {
+    display: flex;
+    overflow-x: auto;
+    gap: 8px;
+    margin: 0 -12px 13px;
+    padding: 2px 12px 5px;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+  }
+  .stats::-webkit-scrollbar { display: none; }
+  .stat {
+    flex: 0 0 142px;
+    min-height: 105px;
+    padding: 12px;
+    border-radius: 17px;
+    display: block;
+    scroll-snap-align: start;
+  }
+  .statIcon { width: 31px; height: 31px; border-radius: 10px; margin-bottom: 9px; }
+  .statIcon svg { width: 15px; height: 15px; }
+  .stat span { font-size: 9px; }
+  .stat strong { font-size: 16px; margin: 3px 0; }
+  .stat small { font-size: 8px; line-height: 1.2; }
+
+  .workspace { display: flex; flex-direction: column; gap: 12px; }
+  .calendar, .agenda { width: 100%; padding: 15px; border-radius: 19px; }
+  .calendar { order: 1; }
+  .agenda { order: 2; }
+  .sectionHead h2, .agendaHead h2 { font-size: 18px; margin: 4px 0 1px; }
+  .sectionHead span, .agendaHead span { font-size: 8px; }
+  .arrows { gap: 5px; }
+  .arrows button, .miniAdd { width: 38px; height: 38px; border-radius: 11px; }
+  .week { margin: 18px 0 6px; gap: 2px; }
+  .week span { font-size: 9px; }
+  .days { gap: 2px; }
+  .days button { height: 48px; border-radius: 12px; }
+  .days button b { font-size: 12px; }
+  .days button.selected { box-shadow: 0 6px 14px rgba(37,99,235,.28); }
+  .days i { width: 5px; height: 5px; bottom: 6px; }
+
+  .agendaBody { margin-top: 13px; }
+  .empty { min-height: 205px; border-radius: 16px; padding: 18px; }
+  .empty div { width: 46px; height: 46px; border-radius: 15px; }
+  .empty b { font-size: 13px; }
+  .empty span { font-size: 10px; line-height: 1.35; }
+  .empty button { font-size: 11px; min-height: 40px; padding: 9px 13px; }
+
+  .shift { border-radius: 16px; margin-bottom: 9px; }
+  .stripe { width: 4px; }
+  .shiftMain { padding: 12px 11px; min-width: 0; }
+  .shiftLine { align-items: center; gap: 8px; }
+  .badge { font-size: 9px; padding: 5px 7px; max-width: 65%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .shiftLine small { font-size: 9px; white-space: nowrap; }
+  .shift h3 { font-size: 18px; margin: 7px 0 6px; }
+  .shift p { font-size: 10px; line-height: 1.35; }
+  .shift p svg { width: 13px; flex: 0 0 auto; }
+  .shiftButtons { flex: 0 0 42px; }
+  .shiftButtons button { width: 42px; }
+  .shiftButtons svg { width: 16px; }
+
+  /* Bottom navigation with iPhone safe-area support */
+  .mobileBar {
+    left: 10px;
+    right: 10px;
+    bottom: calc(8px + env(safe-area-inset-bottom));
+    height: 60px;
+    padding: 4px 18px;
+    border-radius: 20px;
+    background: rgba(255,255,255,.96);
+    border: 1px solid rgba(148,163,184,.18);
+    box-shadow: 0 12px 35px rgba(15,23,42,.20);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .dark .mobileBar { background: rgba(14,24,39,.97); }
+  .mobileBar button { min-width: 54px; height: 50px; justify-content: center; gap: 2px; font-size: 9px; }
+  .mobileBar button svg { width: 19px; height: 19px; }
+  .mobileBar .fab { width: 46px; height: 46px; min-width: 46px; border-radius: 15px; }
+  .mobileBar .fab svg { width: 22px; height: 22px; }
+
+  /* Add/edit form becomes a bottom sheet, much easier to use with one hand */
+  .modalBg { align-items: flex-end; padding: 0; }
+  .editor {
+    width: 100%;
+    max-height: 92dvh;
+    overflow-y: auto;
+    border-radius: 24px 24px 0 0;
+    padding: 19px 16px calc(20px + env(safe-area-inset-bottom));
+    box-shadow: 0 -20px 70px rgba(0,0,0,.30);
+  }
+  .editorTop { margin-bottom: 14px; }
+  .editorTop h2 { font-size: 21px; margin-top: 4px; }
+  .editorTop span { font-size: 8px; }
+  .close { width: 38px; height: 38px; border-radius: 11px; }
+  .formGrid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .formGrid label { font-size: 10px; }
+  .formGrid .full { grid-column: 1 / -1; }
+  .formGrid input, .formGrid select, .formGrid textarea {
+    font-size: 16px; /* prevents iOS Safari input zoom */
+    min-height: 45px;
+    padding: 10px 11px;
+    margin-top: 6px;
+    border-radius: 11px;
+  }
+  .formGrid textarea { min-height: 85px; }
+  .editorBottom { position: sticky; bottom: -20px; margin: 16px -16px -20px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: inherit; border-top: 1px solid rgba(148,163,184,.15); }
+  .cancel, .save, .delete { min-height: 42px; padding: 9px 12px; font-size: 11px; }
+
+  /* Login page */
+  .auth { min-height: 100dvh; padding: 15px; padding-bottom: calc(15px + env(safe-area-inset-bottom)); }
+  .authCard { width: 100%; padding: 26px 20px; border-radius: 23px; }
+  .authCard h1 { font-size: 31px; }
+  .authCard input { font-size: 16px; min-height: 46px; }
+  .authBtn { min-height: 47px; }
+}
+
+@media (max-width: 390px) {
+  main { padding-left: 10px; padding-right: 10px; }
+  .stats { margin-left: -10px; margin-right: -10px; padding-left: 10px; padding-right: 10px; }
+  .stat { flex-basis: 136px; }
+  .calendar, .agenda { padding: 13px; }
+  .days button { height: 45px; }
+  .days button b { font-size: 11px; }
+}
+
+/* Tabló */
+.tabloPage{max-width:1100px}
+.tabloHero{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:22px}
+.tabloHero h1{font-size:48px;line-height:1;margin:8px 0 10px;letter-spacing:-.05em}
+.tabloHero p{margin:0;color:#718096;font-size:14px}
+.tabloCount{min-width:130px;padding:16px 18px;border-radius:20px;background:#1d2c26;color:#fff;display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:center}
+.tabloCount svg{grid-row:1/3;color:#60a5fa}.tabloCount strong{font-size:23px}.tabloCount span{font-size:10px;color:#94a3b8}
+.tabloToolbar{padding:12px;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:15px}
+.searchBox{flex:1;display:flex;align-items:center;gap:9px;background:#f8fafc;border:1px solid #dbe3ec;border-radius:13px;padding:0 12px}
+.dark .searchBox{background:#0d1726;border-color:#2a3b53}
+.searchBox svg{width:17px;color:#94a3b8}.searchBox input{border:0;outline:0;background:transparent;color:inherit;width:100%;height:40px;font-size:12px}.tabloToolbar>span{font-size:11px;color:#718096;font-weight:700;white-space:nowrap}
+.tabloList{display:flex;flex-direction:column;gap:12px}.tabloDay{overflow:hidden}.tabloDayHead{padding:15px 18px;border-bottom:1px solid #e6ebf1}.dark .tabloDayHead{border-color:#24344a}.tabloDayHead b{display:block;font-size:15px;text-transform:capitalize}.tabloDayHead small{color:#718096;font-size:10px;margin-top:3px;display:block}
+.tabloRow{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:13px 18px;border-bottom:1px solid #edf1f5}.tabloRow:last-child{border-bottom:0}.dark .tabloRow{border-color:#1f3045}
+.tabloPerson{display:flex;align-items:center;gap:10px;min-width:0}.personAvatar{width:34px;height:34px;border-radius:11px;background:#f3eadb;color:#b39158;display:grid;place-items:center;font-weight:900;font-size:12px}.dark .personAvatar{background:#172d4a}.tabloPerson strong,.tabloPerson small{display:block}.tabloPerson strong{font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:340px}.tabloPerson small{font-size:10px;color:#718096;margin-top:2px}
+.tabloShift{display:flex;align-items:center;gap:12px;white-space:nowrap}.tabloShift>b{font-size:13px}.tabloBadge{font-size:9px;font-weight:800;padding:5px 8px;border-radius:7px}
+.tabloEmpty{min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#718096;text-align:center}.tabloEmpty svg{width:40px;color:#94a3b8}.tabloEmpty b{color:inherit;font-size:14px}.tabloEmpty span{font-size:11px}.tabloNotice{text-align:center;color:#94a3b8;font-size:10px;margin-top:13px}
+@media(max-width:700px){
+ .tabloPage{padding:18px 12px 20px}.tabloHero{align-items:stretch;flex-direction:column;margin-bottom:14px}.tabloHero h1{font-size:35px}.tabloHero p{font-size:11px;line-height:1.45}.tabloCount{min-width:0;width:100%;grid-template-columns:auto 1fr; padding:12px 15px}.tabloToolbar{padding:9px;display:block}.searchBox{width:100%}.tabloToolbar>span{display:block;margin:7px 3px 1px}.tabloDayHead{padding:12px 13px}.tabloRow{padding:11px 12px;display:block}.tabloPerson{margin-bottom:9px}.tabloPerson strong{max-width:calc(100vw - 90px)}.tabloShift{justify-content:space-between}.tabloShift>b{font-size:12px}
+ .tabloNav{display:none}
+}
+
+/* Modern roster Tabló */
+.tabloPage{max-width:1240px;padding-bottom:70px}
+.tabloHero{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin:26px 0 22px}.tabloHero h1{font-size:50px;line-height:1;margin:8px 0 10px;letter-spacing:-.06em}.tabloHero p{margin:0;color:#718096;font-size:14px}.tabloCount{min-width:150px;padding:15px 18px;border-radius:18px;background:linear-gradient(135deg,#1d2c26,#1e293b);color:#fff;display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:center;box-shadow:0 12px 30px rgba(15,23,42,.15)}.tabloCount svg{grid-row:1/3;color:#60a5fa}.tabloCount strong{font-size:25px}.tabloCount span{font-size:10px;color:#94a3b8}.tabloToolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px;margin-bottom:14px}.tabloNavDates{display:flex;gap:6px}.tabloNavDates button{height:38px;min-width:38px;padding:0 12px;border:1px solid #dbe3ec;background:#fff;border-radius:10px;font-weight:800;color:#475569}.dark .tabloNavDates button{background:#101b2b;border-color:#2a3b53;color:#dbe7f4}.tabloNavDates svg{width:16px}.roster{overflow-x:auto;overflow-y:hidden;padding:0}.rosterTop,.rosterRow{display:grid;grid-template-columns:190px 1fr}.rosterTop{background:#f7f9fc;border-bottom:1px solid #e5eaf0}.dark .rosterTop{background:#0d1726;border-color:#24344a}.rosterNameHead{padding:15px 17px;font-size:9px;font-weight:900;letter-spacing:.13em;color:#94a3b8}.rosterDays{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));min-width:900px}.rosterDays>div{padding:10px 8px;border-left:1px solid #e8edf3;text-align:center}.dark .rosterDays>div{border-color:#22334a}.rosterDays b{display:block;font-size:9px;color:#94a3b8;text-transform:uppercase}.rosterDays span{display:block;font-size:17px;font-weight:900;margin-top:3px}.rosterDays .todayCol{background:#edf5ff;color:#b39158}.dark .rosterDays .todayCol{background:#122844}.rosterRow{min-height:76px;border-bottom:1px solid #edf1f5}.dark .rosterRow{border-color:#1f3045}.rosterRow:last-child{border-bottom:0}.rosterUser{display:flex;align-items:center;gap:10px;padding:11px 14px;min-width:0;background:rgba(248,250,252,.55)}.dark .rosterUser{background:rgba(13,23,38,.55)}.rosterUser strong{display:block;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rosterUser small{display:block;font-size:9px;color:#94a3b8;margin-top:3px}.rosterTimeline{position:relative;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));min-width:900px;min-height:76px}.rosterCell{position:relative;min-height:76px;border-left:1px solid #edf1f5;background-image:linear-gradient(to right,rgba(148,163,184,.10) 1px,transparent 1px);background-size:8.3333% 100%;overflow:visible}.dark .rosterCell{border-color:#1f3045;background-image:linear-gradient(to right,rgba(148,163,184,.08) 1px,transparent 1px)}.rosterShift{position:absolute;top:19px;height:38px;min-width:28px;border-radius:9px;background:linear-gradient(135deg,#b39158,#b89a62);box-shadow:0 5px 12px rgba(37,99,235,.22);color:#fff;display:flex;align-items:center;padding:0 8px;z-index:2;overflow:hidden;white-space:nowrap;font-size:10px;font-weight:800}.rosterShift.overnight{background:linear-gradient(135deg,#0f766e,#6f8f82)}.rosterShift span{overflow:hidden;text-overflow:ellipsis}.timelineLegend{display:flex;gap:18px;align-items:center;justify-content:flex-end;padding:12px 2px 0;color:#94a3b8;font-size:10px}.timelineLegend span{display:flex;align-items:center;gap:5px}.legendDot{width:8px;height:8px;border-radius:50%;background:#b89a62;display:inline-block}.legendDot.other{background:#6f8f82}.tabloNotice{text-align:center;color:#94a3b8;font-size:10px;margin-top:12px}.tabloEmpty{min-height:220px;display:flex;align-items:center;justify-content:center;color:#94a3b8}.searchBox{min-width:0}.searchBox input{font-size:13px}
+@media(max-width:850px){.tabloPage{padding:12px 10px 80px}.tabloHero{align-items:stretch;flex-direction:column;margin:14px 0}.tabloHero h1{font-size:38px}.tabloHero p{font-size:11px}.tabloCount{min-width:0}.tabloToolbar{display:block}.tabloNavDates{margin-top:8px}.tabloNavDates button{flex:1}.roster{overflow-x:auto}.rosterTop,.rosterRow{width:890px;grid-template-columns:155px 1fr}.rosterNameHead{padding-left:12px}.rosterUser{padding:9px 10px}.rosterDays>div{padding:9px 5px}.rosterTimeline{min-width:700px}.timelineLegend{justify-content:flex-start;flex-wrap:wrap}}
+
+/* Tabló 10 napos nézet + részletes szolgálat */
+.rosterTop,.rosterRow{grid-template-columns:190px 1fr}
+.rosterDays{grid-template-columns:repeat(10,minmax(92px,1fr))}
+.rosterTimeline{grid-template-columns:repeat(10,minmax(92px,1fr));min-width:920px}
+.rosterShift{justify-content:center;padding:0 7px;cursor:pointer;border:0;font:inherit;min-width:0;overflow:visible}
+.rosterShift span{overflow:visible;text-overflow:clip;white-space:nowrap;font-size:10px}
+.rosterShift.otherShift{background:linear-gradient(135deg,#0f8f88,#6f8f82)}
+.rosterCell{min-width:92px}
+.tabloDetailBg{z-index:40}
+.tabloDetail{width:min(470px,100%);padding:23px;border-radius:24px}
+.tabloDetailTop{display:flex;justify-content:space-between;align-items:flex-start;gap:15px}
+.tabloDetailTop span{font-size:9px;letter-spacing:.15em;font-weight:800;color:#718096}
+.tabloDetailTop h2{margin:5px 0 0;font-size:24px}
+.tabloDetailUser{display:flex;align-items:center;gap:10px;margin:20px 0;padding:12px;border-radius:15px;background:#f8f5ef}
+.dark .tabloDetailUser{background:#0d1726}
+.tabloDetailUser strong,.tabloDetailUser small{display:block}
+.tabloDetailUser strong{font-size:13px}.tabloDetailUser small{font-size:10px;color:#718096;margin-top:3px}
+.tabloDetailGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tabloDetailGrid>div{display:flex;gap:10px;align-items:flex-start;padding:13px;border:1px solid #e8dfd0;border-radius:14px;background:#fafbfd}
+.dark .tabloDetailGrid>div{border-color:#27384f;background:#101b2b}
+.tabloDetailGrid>div.full{grid-column:1/-1}
+.tabloDetailGrid svg{width:17px;min-width:17px;color:#b89a62;margin-top:2px}
+.tabloDetailGrid small,.tabloDetailGrid strong{display:block}.tabloDetailGrid small{font-size:9px;color:#718096;margin-bottom:3px}.tabloDetailGrid strong{font-size:12px;line-height:1.4}
+.tabloDetailClose{width:100%;margin-top:14px;border:0;border-radius:12px;background:#b39158;color:#fff;padding:11px;font-weight:800;cursor:pointer}
+@media(max-width:850px){
+ .rosterTop,.rosterRow{width:1115px;grid-template-columns:155px 1fr}
+ .rosterDays{grid-template-columns:repeat(10,minmax(96px,1fr))}
+ .rosterTimeline{grid-template-columns:repeat(10,minmax(96px,1fr));min-width:960px}
+ .rosterCell{min-width:96px}
+ .rosterShift{min-width:0}
+ .rosterShift span{font-size:10px}
+ .roster{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .tabloDetail{width:calc(100vw - 24px);max-height:85dvh;overflow:auto;padding:18px}
+ .tabloDetailGrid{grid-template-columns:1fr}
+ .tabloDetailGrid>div.full{grid-column:auto}
+ .tabloDetailTop h2{font-size:21px}
+}
+
+/* Tabló fejlesztések: dátumugrás, szűrés, éjszakai jelzés */
+.tabloToolbar{flex-wrap:wrap}
+.tabloToolbar .searchBox{flex:1 1 360px}
+.tabloFilter,.dateJump{height:38px;border:1px solid #dbe3ec;background:#fff;border-radius:10px;color:#475569;font-weight:700}
+.tabloFilter{padding:0 11px;min-width:155px}
+.dateJump{display:flex;align-items:center;gap:7px;padding:0 9px}
+.dateJump svg{width:16px;color:#b89a62}
+.dateJump input{border:0;background:transparent;color:inherit;font:inherit;font-size:12px;outline:none;min-width:128px}
+.dark .tabloFilter,.dark .dateJump{background:#101b2b;border-color:#2a3b53;color:#dbe7f4}
+.dark .dateJump input{color:#dbe7f4}
+.nightIcon{width:12px!important;height:12px!important;min-width:12px;color:#fff;opacity:.9;margin-left:5px}
+.legendMoon{width:12px;height:12px;color:#94a3b8}
+.rosterShift.overnight{outline:2px solid rgba(255,255,255,.18);box-shadow:0 0 0 1px rgba(6,182,212,.18),0 6px 15px rgba(6,182,212,.2)}
+@media(max-width:850px){
+ .tabloToolbar{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .tabloToolbar .searchBox{grid-column:1/-1;width:100%}
+ .tabloFilter,.dateJump{width:100%;min-width:0}
+ .dateJump input{min-width:0;width:100%}
+ .tabloNavDates{grid-column:1/-1;margin-top:0}
+ .tabloNavDates button{flex:1}
+}
+.nextCard .nextWith{display:flex;align-items:center;gap:5px;margin-top:8px;color:#cbd5e1}
+.nextCard .nextWith svg{flex:0 0 auto;color:#60a5fa}
+.optional{font-size:.72em;opacity:.58;font-weight:500}.shiftCallSign{display:block;font-size:10px;opacity:.82;margin-top:2px;font-weight:600}.nextWith{display:flex;align-items:center;gap:5px}
+
+/* Tabló timeline javítás: a szolgálatok a megfelelő napra kerülnek, és nem fedik egymást. */
+.rosterRow{align-items:stretch}
+.rosterUser{align-self:stretch}
+.rosterTimeline{align-self:stretch;overflow:visible}
+.rosterCell{align-self:stretch}
+.rosterShift{height:34px;min-height:34px;box-sizing:border-box;z-index:3;overflow:visible}
+.rosterShift span{display:flex;align-items:center;justify-content:center;gap:3px;overflow:visible;white-space:nowrap;text-overflow:clip;text-shadow:0 1px 2px rgba(0,0,0,.22)}
+.rosterShift.overnight{z-index:4}
+@media(max-width:850px){
+  .rosterShift{height:34px;min-height:34px}
+  .rosterShift span{font-size:9px}
+}
+
+/* FINAL TABLÓ TIMELINE LAYOUT */
+.tabloPage>main{max-width:1450px;padding-left:18px;padding-right:18px}
+.roster{width:100%;overflow:hidden}
+.rosterTop,.rosterRow{grid-template-columns:175px minmax(0,1fr)}
+.rosterDays{grid-template-columns:repeat(10,minmax(0,1fr))}
+.rosterTimeline{grid-template-columns:repeat(10,minmax(0,1fr));min-width:0;width:100%;position:relative}
+.rosterCell{min-width:0;overflow:visible}
+.rosterShift{height:36px;min-height:36px;border-radius:9px;padding:0 5px;font-size:8px;line-height:1;overflow:hidden}
+.rosterShift span{font-size:8px;font-weight:850;white-space:nowrap;overflow:hidden;text-overflow:clip}
+.rosterShift.overnight{overflow:visible}
+.rosterShift.overnight span{overflow:visible}
+.rosterUser{padding-left:14px;padding-right:10px}
+@media(max-width:1250px){
+  .tabloPage>main{max-width:100%;}
+  .rosterTop,.rosterRow{width:100%;grid-template-columns:155px 1fr}
+  .roster{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .rosterTop,.rosterRow{min-width:1115px}
+  .rosterDays{grid-template-columns:repeat(10,96px)}
+  .rosterTimeline{grid-template-columns:repeat(10,96px);min-width:960px}
+}
+@media(max-width:700px){
+  .tabloPage>main{padding:18px 10px 80px}
+  .rosterTop,.rosterRow{min-width:1095px;grid-template-columns:145px 1fr}
+  .rosterDays{grid-template-columns:repeat(10,95px)}
+  .rosterTimeline{grid-template-columns:repeat(10,95px);min-width:950px}
+  .rosterShift{height:34px;min-height:34px;padding:0 4px}
+  .rosterShift span{font-size:8px}
+}
+
+/* DESKTOP Tabló width fix: fill the available desktop viewport while keeping mobile unchanged */
+@media (min-width: 851px) {
+  .tabloPage {
+    width: 100%;
+    max-width: none;
+  }
+  .tabloPage > main {
+    width: 100%;
+    max-width: 1540px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  .tabloPage .roster {
+    width: 100%;
+  }
+  .tabloPage .rosterTop,
+  .tabloPage .rosterRow {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: 190px minmax(0, 1fr);
+  }
+  .tabloPage .rosterDays,
+  .tabloPage .rosterTimeline {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+  }
+  .tabloPage .rosterCell {
+    min-width: 0;
+  }
+}
+
+
+/* Szabadság + túlóra */
+.calendarSickMark{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);font-style:normal;font-size:25px;line-height:1;font-weight:950;color:#ef4444;text-shadow:0 2px 5px rgba(239,68,68,.22);pointer-events:none}
+.calendarVacationMark{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);font-style:normal;font-size:25px;line-height:1;font-weight:950;color:#ef4444;text-shadow:0 2px 5px rgba(239,68,68,.22);pointer-events:none}
+.days button{position:relative}
+.vacationShift .stripe,.sickShift .stripe{background:#ef4444}.vacationBadge{background:#fee2e2!important;color:#dc2626!important}.dark .vacationBadge{background:rgba(239,68,68,.14)!important;color:#f87171!important}
+.overtimeShift .stripe{background:#ef4444!important}.overtimeShift .badge{color:#ef4444!important}.overtimeShift{border-color:rgba(239,68,68,.18)}
+.sickInfo{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border-radius:13px;border:1px solid #fecaca;background:#fff7f7;color:#991b1b;font-size:11px}.dark .sickInfo{background:rgba(127,29,29,.14);border-color:#5b2525;color:#fca5a5}.sickInfo span{font-size:10px;opacity:.8}
+.vacationInfo,.overtimeInfo{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border-radius:13px;border:1px solid #fecaca;background:#fff7f7;color:#991b1b;font-size:11px}.overtimeInfo{border-color:#fecaca;background:#fff7f7}.dark .vacationInfo,.dark .overtimeInfo{background:rgba(127,29,29,.14);border-color:#5b2525;color:#fca5a5}.vacationInfo span,.overtimeInfo span{font-size:10px;opacity:.8}
+.rosterVacation{position:absolute;top:50%;transform:translateY(-50%);height:48px;border:0;background:transparent;color:#ef4444;font-size:36px;font-weight:950;line-height:1;z-index:6;cursor:pointer;text-shadow:0 2px 7px rgba(239,68,68,.28)}.rosterVacation:hover{background:rgba(239,68,68,.06);border-radius:8px}.rosterSick{font-size:30px!important}.legendB{font-size:16px;line-height:8px;color:#ef4444;font-style:normal;font-weight:950}
+.rosterShift.overtimeShift{background:linear-gradient(135deg,#dc2626,#ef4444);box-shadow:0 5px 12px rgba(239,68,68,.24);border-radius:0 9px 9px 0!important;width:12px!important;min-width:12px!important;max-width:12px!important;padding:0!important;overflow:hidden!important}.rosterShift.overtimeShift span{display:none!important;font-size:0}
+.timelineLegend .overtimeLegend{background:#ef4444}.legendX{font-size:17px;line-height:8px;color:#ef4444;font-style:normal;font-weight:900}
+@media(max-width:700px){.rosterVacation{font-size:34px;height:44px}.rosterShift.overtimeShift span{font-size:8px}}
+
+
+/* Mobil javítás – az egynapos szolgálatok ne lógjanak át a következő napba */
+@media (max-width: 700px) {
+  /* Mobil: az egynapos szolgálat teljes felirata maradjon a saját napi téglalapján belül.
+     Nem levágjuk a szöveget, hanem a blokk szélességéhez igazítjuk a betűméretet. */
+  .tabloPage .rosterTimeline {
+    overflow: hidden;
+  }
+
+  .tabloPage .rosterShift:not(.overnight) {
+    box-sizing: border-box;
+    max-width: calc(10% - 2px);
+    overflow: hidden !important;
+    container-type: inline-size;
+  }
+
+  .tabloPage .rosterShift:not(.overnight) span {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    white-space: nowrap !important;
+    font-size: clamp(5px, 8cqw, 9px) !important;
+    letter-spacing: -0.12px;
+    line-height: 1;
+  }
+
+  /* A nagyon rövid, egy napon belüli szolgálatok kapjanak akkora blokkot,
+     amiben a teljes időintervallum olvasható, de a nap határát nem lépik át. */
+  .tabloPage .rosterShift:not(.overnight) {
+    min-width: 42px;
+  }
+
+  /* Az átnyúló/éjszakai szolgálat továbbra is megjelenhet a következő napon. */
+  .tabloPage .rosterShift.overnight {
+    overflow: visible;
+  }
+
+  .tabloPage .rosterShift.overnight span {
+    overflow: visible;
+    white-space: nowrap;
+  }
+}
+
+/* Statisztikák / havi Tabló / admin */
+.viewToggle{display:flex;gap:5px;margin-left:auto}.viewToggle button{height:38px;padding:0 12px;border:1px solid #dbe3ec;background:#fff;border-radius:10px;font-weight:800;color:#64748b;cursor:pointer}.viewToggle button.active{background:#b39158;border-color:#b39158;color:#fff}.dark .viewToggle button{background:#101b2b;border-color:#2a3b53;color:#dbe7f4}.dark .viewToggle button.active{background:#b39158;border-color:#b39158;color:#fff}
+.monthRoster{overflow:auto;padding:0}.monthRosterHead,.monthRosterRow{display:grid;grid-template-columns:190px minmax(900px,1fr);min-width:1090px}.monthRosterHead{background:#f7f9fc;border-bottom:1px solid #e5eaf0}.dark .monthRosterHead{background:#0d1726;border-color:#24344a}.monthRosterHead>div{font-size:10px;font-weight:800;color:#94a3b8}.monthHeadName{padding:11px 16px}.monthHeaderDays{display:grid;grid-template-columns:repeat(31,minmax(32px,1fr));min-width:900px}.monthHeaderDays>div{padding:11px 5px;text-align:center;border-left:1px solid #e8edf3}.monthHeaderDays .todayCol{background:#edf5ff;color:#b39158}.dark .monthHeaderDays .todayCol{background:#122844}.monthRosterRow{min-height:65px;border-bottom:1px solid #edf1f5}.dark .monthRosterRow{border-color:#1f3045}.monthRosterUser{display:flex;align-items:center;gap:9px;padding:8px 12px;background:rgba(248,250,252,.55);min-width:0}.dark .monthRosterUser{background:rgba(13,23,38,.55)}.monthRosterUser strong,.monthRosterUser small{display:block}.monthRosterUser strong{font-size:11px}.monthRosterUser small{font-size:9px;color:#94a3b8;margin-top:2px}.monthRosterDays{display:grid;grid-template-columns:repeat(31,minmax(32px,1fr));min-width:900px}.monthCell{border-left:1px solid #edf1f5;display:flex;align-items:center;justify-content:center;gap:2px;position:relative}.dark .monthCell{border-color:#1f3045}.monthMark{width:14px;height:14px;border:0;border-radius:4px;background:#b89a62;cursor:pointer}.monthOvertime{background:#ef4444}.monthVacation{width:24px;height:24px;border:0;background:transparent;color:#ef4444;font-size:23px;font-weight:900;line-height:1;cursor:pointer}.pageHero{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin:28px 0 22px}.pageHero h1{font-size:45px;line-height:1;margin:8px 0 10px;letter-spacing:-.05em}.pageHero p{margin:0;color:#718096}.monthPager{display:flex;gap:6px}.monthPager button{height:38px;min-width:38px;padding:0 12px;border:1px solid #dbe3ec;background:#fff;border-radius:10px;font-weight:800;color:#475569;cursor:pointer}.dark .monthPager button{background:#101b2b;border-color:#2a3b53;color:#dbe7f4}.statsGrid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.statPanel{padding:20px}.statPanel h2{margin:0 0 14px;font-size:17px}.statRow{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #edf1f5;font-size:12px}.dark .statRow{border-color:#22334a}.statRow:last-child{border-bottom:0}.statRow span{color:#718096}.bigNumber{font-size:38px;font-weight:900;color:#b39158;margin:12px 0 3px}.statPanel p{color:#718096;font-size:11px}.adminTable{overflow:hidden}.adminTableHead,.adminTableRow{display:grid;grid-template-columns:1.35fr 1.35fr 1fr .65fr .65fr .65fr .5fr;gap:10px;align-items:center;padding:13px 16px}.adminTableHead{background:#f7f9fc;color:#94a3b8;font-size:9px;font-weight:900;text-transform:uppercase}.dark .adminTableHead{background:#0d1726}.adminTableRow{border-top:1px solid #edf1f5;font-size:11px}.dark .adminTableRow{border-color:#1f3045}.adminTableRow>div strong,.adminTableRow>div small{display:block}.adminTableRow>div small{color:#94a3b8;font-size:9px;margin-top:2px}.adminDelete{border:0;background:#fee2e2;color:#dc2626;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;cursor:pointer}.adminDelete:disabled{opacity:.3;cursor:not-allowed}
+@media(max-width:850px){.viewToggle{margin-top:8px}.pageHero{align-items:stretch;flex-direction:column}.pageHero h1{font-size:36px}.statsGrid{grid-template-columns:1fr}.adminTable{overflow-x:auto}.adminTableHead,.adminTableRow{min-width:900px}.monthRosterHead,.monthRosterRow{grid-template-columns:145px minmax(930px,1fr);min-width:1075px}}
+@media(max-width:560px){.viewToggle{display:grid;grid-template-columns:1fr 1fr;margin-top:8px}.viewToggle button{width:100%}.pageHero{margin:18px 0}.pageHero h1{font-size:34px}.monthPager button{flex:1}.monthRosterHead,.monthRosterRow{grid-template-columns:130px minmax(930px,1fr)}.monthRosterDays{min-width:930px}.monthRosterUser{padding:7px 8px}.monthRosterUser .personAvatar{width:29px;height:29px}.monthRosterUser strong{font-size:10px}}
+
+/* Admin – felhasználókezelés és rendszerbeállítások */
+.adminTabs{display:flex;gap:10px;margin:0 0 18px;flex-wrap:wrap}.adminTabs button{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border,#dbe3ef);background:var(--card,#fff);color:inherit;border-radius:12px;padding:11px 15px;font-weight:700;cursor:pointer}.adminTabs button svg{width:17px;height:17px}.adminTabs button.active{background:#b39158;color:#fff;border-color:#b39158}.adminActions{display:flex;gap:6px;justify-content:flex-end}.adminActions button{width:36px;height:36px;border-radius:10px;border:1px solid var(--border,#dbe3ef);display:grid;place-items:center;cursor:pointer}.adminActions svg{width:17px;height:17px}.adminEdit{background:#eff6ff;color:#b39158}.adminDelete{background:#fef2f2;color:#dc2626}.adminDelete:disabled{opacity:.35;cursor:not-allowed}.settingsPanel{padding:22px}.settingsGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.settingsGrid label{display:flex;flex-direction:column;gap:8px;font-weight:700}.settingsGrid label.full{grid-column:1/-1}.settingsGrid input,.settingsGrid textarea{width:100%;box-sizing:border-box;border:1px solid var(--border,#dbe3ef);background:var(--input,#fff);color:inherit;border-radius:12px;padding:12px 13px;font:inherit}.settingsGrid textarea{min-height:130px;resize:vertical;line-height:1.5}.settingsGrid small{font-weight:400;opacity:.7}.settingsBottom{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-top:22px;padding-top:18px;border-top:1px solid var(--border,#dbe3ef);font-size:13px;opacity:.9}.settingsBottom .save{display:inline-flex;align-items:center;gap:8px}.settingsBottom .save svg{width:17px}.adminEditor{max-width:680px}@media(max-width:800px){.settingsGrid{grid-template-columns:1fr}.settingsGrid label.full{grid-column:auto}.settingsBottom{flex-direction:column;align-items:stretch}.settingsBottom .save{justify-content:center}.adminTable{overflow-x:auto}.adminTableHead,.adminTableRow{min-width:760px}}
+
+/* Admin dark-theme contrast fix */
+.dark .adminTabs button:not(.active){
+  background:#101b2b;
+  border-color:#2a3b53;
+  color:#dbe7f4;
+}
+.dark .adminTabs button:not(.active):hover{
+  background:#17263a;
+  border-color:#3b506d;
+  color:#ffffff;
+}
+.dark .settingsGrid input,
+.dark .settingsGrid textarea,
+.dark .settingsGrid select{
+  background:#0d1726;
+  border-color:#2a3b53;
+  color:#f8fafc;
+  color-scheme:dark;
+}
+.dark .settingsGrid input::placeholder,
+.dark .settingsGrid textarea::placeholder{color:#718096}
+.dark .settingsGrid option{background:#0d1726;color:#f8fafc}
+.dark .settingsPanel{color:#f8fafc}
+.dark .settingsGrid label{color:#dbe7f4}
+.dark .settingsGrid small{color:#94a3b8}
+.dark .settingsBottom{border-color:#2a3b53;color:#94a3b8}
+.dark .adminTableHead{color:#94a3b8}
+.dark .adminTableRow{color:#e8dfd0}
+.dark .adminActions button:not(.adminEdit):not(.adminDelete){background:#17263a;color:#dbe7f4}
+
+/* Havi Tabló – ugyanaz az idővonalas megjelenítés, mint a 10 napos nézetben */
+.tabloPage .monthRoster{
+  overflow-x:auto;
+  overflow-y:hidden;
+  -webkit-overflow-scrolling:touch;
+  padding:0;
+}
+.tabloPage .monthRosterHead,
+.tabloPage .monthRosterRow{
+  display:grid;
+  grid-template-columns:190px minmax(1px,1fr);
+  min-width:0;
+}
+.tabloPage .monthHeaderDays{
+  display:grid;
+  min-width:0;
+}
+.tabloPage .monthHeaderDays>div{
+  min-width:0;
+  padding:8px 3px;
+  text-align:center;
+  border-left:1px solid #e8edf3;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:2px;
+}
+.tabloPage .monthHeaderDays>div b{
+  font-size:9px;
+  font-weight:800;
+}
+.tabloPage .monthHeaderDays>div span{
+  font-size:12px;
+  font-weight:800;
+}
+.tabloPage .monthRosterRow{
+  position:relative;
+}
+.tabloPage .monthRosterTimeline{
+  position:relative;
+  min-width:0;
+  overflow:visible;
+}
+.tabloPage .monthRosterGrid{
+  position:absolute;
+  inset:0;
+  display:grid;
+  min-width:0;
+  pointer-events:none;
+}
+.tabloPage .monthRosterGrid .monthCell{
+  min-width:0;
+  min-height:100%;
+}
+.tabloPage .monthShift{
+  position:absolute;
+  z-index:3;
+  height:38px;
+  min-width:0;
+  padding:0 4px;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:9px;
+  background:#b39158;
+  color:#fff;
+  cursor:pointer;
+  box-shadow:0 4px 12px rgba(0,0,0,.18);
+  font-size:8px;
+  letter-spacing:-.15px;
+  line-height:1;
+  overflow:hidden;
+  white-space:nowrap;
+}
+.tabloPage .monthShift span{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:4px;
+  width:100%;
+  height:100%;
+  overflow:visible;
+  white-space:nowrap;
+  text-overflow:clip;
+}
+.tabloPage .monthShift.otherShift{
+  background:#14b8a6;
+}
+.tabloPage .monthShift.monthOvertimeShift{
+  background:#ef4444;
+}
+.tabloPage .monthShift.overnight{
+  box-shadow:0 4px 12px rgba(0,0,0,.22);
+}
+.tabloPage .monthShift .nightIcon{
+  width:11px;
+  height:11px;
+  flex:none;
+}
+.tabloPage .monthVacation{
+  position:absolute;
+  z-index:4;
+  top:0;
+  bottom:0;
+  margin:0;
+  padding:0;
+  border:0;
+  border-left:1px solid rgba(239,68,68,.08);
+  border-right:1px solid rgba(239,68,68,.08);
+  background:transparent;
+  color:#ef4444;
+  font-size:25px;
+  font-weight:900;
+  line-height:1;
+  cursor:pointer;
+}
+.tabloPage .monthSick{font-size:24px}.tabloPage .monthVacation:hover{
+  background:rgba(239,68,68,.07);
+}
+.dark .tabloPage .monthHeaderDays>div{
+  border-color:#1f3045;
+}
+.dark .tabloPage .monthRosterGrid .monthCell{
+  border-color:#1f3045;
+}
+.dark .tabloPage .monthHeaderDays .todayCol{
+  background:#122844;
+  color:#60a5fa;
+}
+
+@media(max-width:850px){
+  .tabloPage .monthRosterHead,
+  .tabloPage .monthRosterRow{
+    grid-template-columns:145px minmax(2852px,1fr);
+    min-width:2997px;
+  }
+  .tabloPage .monthRosterTimeline,
+  .tabloPage .monthHeaderDays,
+  .tabloPage .monthRosterGrid{
+    min-width:2852px;
+  }
+  .tabloPage .monthShift{
+    min-width:0;
+    height:34px;
+    padding:0 4px;
+    font-size:7.5px;
+  }
+  .tabloPage .monthHeadName{
+    padding:10px 10px;
+  }
+}
+
+/* Havi Tabló: kompakt napok, teljes idővonal. A normál szolgálat nem lóg át; az éjszakás a tényleges időtartamán átnyúlhat a következő napra. */
+.tabloPage .monthShift span{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:4px;
+  width:100%;
+  height:100%;
+  overflow:visible;
+  text-overflow:clip;
+  white-space:nowrap;
+}
+.tabloPage .monthShift:not(.overnight){
+  overflow:hidden;
+}
+.tabloPage .monthShift.overnight{
+  overflow:visible;
+}
+
+
+/* Rendszerállapot */
+.statusPage{display:flex;flex-direction:column;gap:18px;padding-bottom:40px}
+.statusTop{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:22px 24px}
+.statusTop>div>span,.statusPanel>span,.statusService>div:nth-child(2)>span{display:block;font-size:11px;letter-spacing:.12em;font-weight:800;color:#64748b}
+.statusTop h2{margin:5px 0 3px;font-size:24px}
+.statusTop small{color:#64748b}
+.statusRefresh{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.statusGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.statusGrid.statusStats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.statusService{display:flex;align-items:center;gap:15px;padding:20px}
+.statusIcon{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:rgba(59,130,246,.1);color:#b89a62}
+.statusIcon svg{width:21px;height:21px}
+.statusService h3{margin:5px 0 3px;font-size:17px}
+.statusService small{color:#64748b}
+.statusDot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:1px}
+.statusDot.online{background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.12)}
+.statusPanel{padding:21px 22px}
+.statusPanel>strong{display:block;font-size:32px;margin:7px 0 14px}
+.statusRows{display:flex;flex-direction:column;gap:8px;border-top:1px solid rgba(148,163,184,.18);padding-top:12px}
+.statusRows div{display:flex;justify-content:space-between;gap:12px;color:#64748b;font-size:13px}
+.statusRows b{color:inherit;font-weight:700;text-align:right}
+@media(max-width:1000px){
+  .statusGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .statusGrid.statusStats{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .statusTop{align-items:flex-start;flex-direction:column;padding:18px}
+  .statusGrid{grid-template-columns:1fr}
+  .statusService{padding:17px}
+  .statusPanel{padding:18px}
+}
+.dark-mode .statusTop small,.dark-mode .statusService small,.dark-mode .statusRows div{color:#94a3b8}
+.dark-mode .statusTop>div>span,.dark-mode .statusPanel>span,.dark-mode .statusService>div:nth-child(2)>span{color:#94a3b8}
+
+/* Borostyán Med Hotel arculat */
+:root{color-scheme:light} .brand b{letter-spacing:.015em}.brandIcon{background:linear-gradient(145deg,#c7aa72,#947446);box-shadow:0 8px 25px #94744630}.primary,.save{background:linear-gradient(135deg,#b89a62,#947446);box-shadow:0 8px 24px #94744630}.welcome h1 em{color:#a78954}.dark .brandIcon{color:#fff}
