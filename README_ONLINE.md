@@ -25,4 +25,4 @@ A health check útvonal: `/health`.
 A rendszer munkaidő-bejegyzéseket kezel. A rögzített adatok automatikus törlése ki van kapcsolva, hogy a korábbi munkaidő-adatok megmaradjanak. A tényleges munkajogi jelenléti és bérszámfejtési megfelelőséget a hotel belső szabályai szerint külön ellenőrizni kell.
 
 ## Első használat
-A korábbi rendszer fő adminisztrátori azonosítója megmaradt. A munkatársak a bejelentkezési képernyőn regisztrálhatnak. Éles használat előtt érdemes a regisztrációt adminisztrátori jóváhagyáshoz kötni.
+Az adatbázis első inicializálásakor automatikusan létrejön az Admin / Admin123 alap adminfiók. Első belépés után azonnal változtasd meg a jelszót. Az adminisztrációs felületen a Felhasználók szerkesztésénél más munkatársaknak is adhatsz Adminisztrátor jogosultságot. A munkatársak a bejelentkezési képernyőn regisztrálhatnak; az új fiókok alapértelmezésben Munkavállaló szerepkört kapnak.

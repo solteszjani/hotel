@@ -1,3 +1,4 @@
+import bcrypt from "bcryptjs";
 import pg from "pg";
 const { Pool } = pg;
 let pool;
@@ -20,6 +21,7 @@ export async function ensureDb(){
           created_at TIMESTAMPTZ DEFAULT NOW()
         );
         ALTER TABLE users ADD COLUMN IF NOT EXISTS username TEXT;
+        ALTER TABLE users ADD COLUMN IF NOT EXISTS role TEXT NOT NULL DEFAULT 'employee';
         ALTER TABLE users ALTER COLUMN email DROP NOT NULL;
         WITH ranked AS (
           SELECT id, split_part(email,'@',1) AS base, ROW_NUMBER() OVER (PARTITION BY split_part(email,'@',1) ORDER BY id) AS rn
@@ -64,6 +66,22 @@ export async function ensureDb(){
         UPDATE system_settings SET value='Recepciós|Szobaasszony / szobafiú|Wellness munkatárs|Felszolgáló|Szakács|Karbantartó|Rendezvényszervező|Műszakvezető' WHERE key='call_signs' AND value LIKE 'Józsefváros-%';
         UPDATE system_settings SET value='Borostyán Med Hotel – Munkaidő' WHERE key='app_name' AND value='Szolgálat Naptár';
       `);
+      // Alapértelmezett főadmin létrehozása / frissítése egyszer, verziózott jelölővel.
+      // A jelszó kizárólag hash formában kerül az adatbázisba.
+      const seeded = await db.query("SELECT value FROM system_settings WHERE key='admin_seeded_v2'");
+      if (!seeded.rowCount) {
+        const passwordHash = await bcrypt.hash("Admin123", 12);
+        const existingAdmin = await db.query("SELECT id FROM users WHERE LOWER(username)=LOWER($1) ORDER BY id LIMIT 1", ["Admin"]);
+        if (existingAdmin.rowCount) {
+          await db.query("UPDATE users SET username=$1,password_hash=$2,role='admin' WHERE id=$3", ["Admin", passwordHash, existingAdmin.rows[0].id]);
+        } else {
+          await db.query("INSERT INTO users(username,email,password_hash,role) VALUES($1,NULL,$2,'admin') ON CONFLICT DO NOTHING", ["Admin", passwordHash]);
+        }
+        await db.query("UPDATE users SET role='admin' WHERE LOWER(username)=LOWER($1)", ["Admin"]);
+        await db.query("INSERT INTO system_settings(key,value) VALUES('admin_seeded_v2','true') ON CONFLICT(key) DO NOTHING");
+      }
+      // A régi, név alapján adminisztrált főfiók megkapja az admin szerepkört.
+      await db.query("UPDATE users SET role='admin' WHERE LOWER(username)=LOWER($1)", ["Admin"]);
       // Munkaidő-nyilvántartási adatok automatikus törlése kikapcsolva.
       return true;
     })().catch(err=>{initPromise=undefined;throw err});
