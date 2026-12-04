@@ -746,3 +746,6 @@
 :root{color-scheme:light} .brand b{letter-spacing:.015em}.brandIcon{background:linear-gradient(145deg,#c7aa72,#947446);box-shadow:0 8px 25px #94744630}.primary,.save{background:linear-gradient(135deg,#b89a62,#947446);box-shadow:0 8px 24px #94744630}.welcome h1 em{color:#a78954}.dark .brandIcon{color:#fff}
 
 .roleBadge{display:inline-block;padding:5px 8px;border-radius:8px;background:#edf2f7;color:#526174;font-size:10px;font-weight:800;white-space:nowrap}.roleBadge.adminRole{background:#f4ead7;color:#8a672f}
+
+/* Borostyán Med Hotel arculati embléma */
+.brandIcon{overflow:hidden;padding:0;background:#0d3b2b!important;border:1px solid #c7aa72}.brandIcon img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}.authLogo{overflow:hidden;padding:0;background:#0d3b2b!important}.authLogo img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}

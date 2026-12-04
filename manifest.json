@@ -1,6 +1,6 @@
 {
-  "name": "Borostyán Med Hotel – Munkaidő",
-  "short_name": "Borostyán Munkaidő",
+  "name": "Borostyán Med Hotel – Munkaidő-nyilvántartás",
+  "short_name": "Borostyán Med Hotel",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#f8f5ef",
